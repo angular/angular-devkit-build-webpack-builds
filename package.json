@@ -1,6 +1,6 @@
 {
   "name": "@angular-devkit/build-webpack",
-  "version": "0.2203.2+sha-e408744",
+  "version": "0.2203.2+sha-e78f2bc",
   "description": "Webpack Builder for Architect",
   "experimental": true,
   "main": "src/index.js",
@@ -16,7 +16,7 @@
     "./*.js": "./*.js"
   },
   "dependencies": {
-    "@angular-devkit/architect": "github:angular/angular-devkit-architect-builds#e408744",
+    "@angular-devkit/architect": "github:angular/angular-devkit-architect-builds#e78f2bc",
     "rxjs": "7.8.2"
   },
   "peerDependencies": {
